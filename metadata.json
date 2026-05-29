@@ -1,0 +1,6 @@
+{
+  "name": "Eletricista Residencial e Emergência",
+  "description": "Encontre eletricistas profissionais para serviços residenciais e de emergência em horário comercial. Orçamento rápido e WhatsApp imediato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
